@@ -407,7 +407,7 @@ repositório que funciona sem configuração humana pendente.
 
 | # | Item | Como fechou |
 |---|---|---|
-| N13 | `/auditoria-poda` era invocada e não existia | [`.claude/skills/auditoria-poda/SKILL.md`](../.claude/skills/auditoria-poda/SKILL.md), no padrão prompt-ponteiro |
+| N13 | `/auditoria-poda` era invocada e não existia | [`.claude/skills/auditoria-poda-n2/SKILL.md`](../.claude/skills/auditoria-poda-n2/SKILL.md) (nasceu como `auditoria-poda`; renomeada em 2026-12-29), no padrão prompt-ponteiro |
 | N14 | Blueprint dizia "nenhuma rotina em produção ainda", com três rodando | status corrigido |
 | N15 | Backlog pedia merge do #7 e primeira run do watchdog, ambos já feitos | itens retirados |
 | N16 | Topologia de branches do `AGENTS.md` voltou a envelhecer no merge seguinte | reescrita sem contagem nominal |
