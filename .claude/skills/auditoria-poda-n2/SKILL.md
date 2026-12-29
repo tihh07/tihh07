@@ -1,5 +1,5 @@
 ---
-name: auditoria-poda
+name: auditoria-poda-n2
 description: Auditoria read-only de poda do repositório público. Procura o peso morto que a governança N2 não cobre — referência quebrada, documentação que descreve realidade antiga, duplicação sem canônico declarado e artefato órfão. Não remove nada — reporta candidatos a poda com evidência, para decisão humana.
 allowed-tools: Read, Grep, Glob, Bash(git *)
 ---
